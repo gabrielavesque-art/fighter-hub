@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T23:09:31.205Z",
+ "built": "2026-11-30T17:04:00.319Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -27,14 +27,6 @@
      "a": "Levan Chokheli",
      "b": "Islam Dulatov",
      "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Serghei Spivac",
-     "b": "Mário Pinto",
-     "wc": "Heavyweight",
      "title": false,
      "rounds": 3,
      "card": "main"
