@@ -1,12 +1,20 @@
 {
- "built": "2026-12-03T05:12:24.322Z",
+ "built": "2026-12-03T18:50:16.694Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
-   "name": "UFC Fight Night 295",
+   "name": "UFC Fight Night: Adesanya vs. Kopylov",
    "date": "2026-12-05",
    "location": "anb Arena, Riyadh, Saudi Arabia",
    "bouts": [
+    {
+     "a": "Israel Adesanya",
+     "b": "Roman Kopylov",
+     "wc": "Middleweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
     {
      "a": "Ian Machado Garry",
      "b": "Yaroslav Amosov",
@@ -110,14 +118,6 @@
      "title": false,
      "rounds": 3,
      "card": "prelim"
-    },
-    {
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
-     "wc": "Middleweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
     }
    ],
    "src": "wikipedia",
