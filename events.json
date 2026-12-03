@@ -1,20 +1,12 @@
 {
- "built": "2026-12-02T14:26:53.763Z",
+ "built": "2026-12-03T05:12:24.322Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
-   "name": "UFC Fight Night: Adesanya vs. Magomedov",
+   "name": "UFC Fight Night 295",
    "date": "2026-12-05",
    "location": "anb Arena, Riyadh, Saudi Arabia",
    "bouts": [
-    {
-     "a": "Israel Adesanya",
-     "b": "Sharabutdin Magomedov",
-     "wc": "Middleweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
     {
      "a": "Ian Machado Garry",
      "b": "Yaroslav Amosov",
@@ -118,6 +110,14 @@
      "title": false,
      "rounds": 3,
      "card": "prelim"
+    },
+    {
+     "a": "Israel Adesanya",
+     "b": "Roman Kopylov",
+     "wc": "Middleweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
     }
    ],
    "src": "wikipedia",
