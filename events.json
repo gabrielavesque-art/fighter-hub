@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T14:28:32.769Z",
+ "built": "2026-12-05T23:16:16.625Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -8,119 +8,119 @@
    "location": "anb Arena, Riyadh, Saudi Arabia",
    "bouts": [
     {
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
+     "a": "JunYong Park",
+     "b": "Marco Tulio",
      "wc": "Middleweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Ian Machado Garry",
-     "b": "Yaroslav Amosov",
-     "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Luke Riley",
-     "b": "Gabriel Santos",
-     "wc": "Featherweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Levan Chokheli",
-     "b": "Islam Dulatov",
-     "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Mairon Santos",
-     "b": "Akbar Abdullaev",
-     "wc": "Lightweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Magomed Tuchalov",
-     "b": "Ion Cuțelaba",
-     "wc": "Light Heavyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Uran Satybaldiev",
-     "b": "Ivan Gnizditskiy",
-     "wc": "Light Heavyweight",
      "title": false,
      "rounds": 3,
      "card": "prelim"
     },
     {
-     "a": "Abdul Hussein",
-     "b": "Hecher Sosa",
+     "a": "Yaroslav Amosov",
+     "b": "Ian Machado Garry",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Mario Pinto",
+     "b": "Serghei Spivac",
+     "wc": "Heavyweight",
+     "title": false,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Gabriel Santos",
+     "b": "Luke Riley",
+     "wc": "Featherweight",
+     "title": false,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Elves Brener",
+     "b": "Mateusz Rebecki",
+     "wc": "Lightweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Hecher Sosa",
+     "b": "Abdul Hussein",
      "wc": "Bantamweight",
      "title": false,
      "rounds": 3,
      "card": "prelim"
     },
     {
-     "a": "Mateusz Rębecki",
-     "b": "Elves Brener",
-     "wc": "Lightweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Modestino Rodrigues",
-     "b": "Matthieu Letho Duclos",
+     "a": "Matthieu Letho Duclos",
+     "b": "Modestino Rodrigues",
      "wc": "Middleweight",
      "title": false,
      "rounds": 3,
      "card": "prelim"
     },
     {
-     "a": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
+     "a": "Mehemmedeli Osmanli",
+     "b": "Pavel Andrusca",
+     "wc": "Bantamweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Ivan Gnizditskiy",
+     "b": "Uran Satybaldiev",
+     "wc": "Light Heavyweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Jafel Filho",
+     "b": "Bruno Silva",
      "wc": "Flyweight",
      "title": false,
      "rounds": 3,
      "card": "prelim"
     },
     {
-     "a": "Pavel Andrusca",
-     "b": "Mehemmedeli Osmanli",
-     "wc": "Bantamweight",
+     "a": "Ion Cutelaba",
+     "b": "Magomed Tuchalov",
+     "wc": "Light Heavyweight",
      "title": false,
-     "rounds": 3,
-     "card": "prelim"
+     "rounds": 5,
+     "card": "main"
     },
     {
-     "a": "Marco Tulio",
-     "b": "Park Jun-yong",
-     "wc": "Middleweight",
+     "a": "Akbar Abdullaev",
+     "b": "Mairon Santos",
+     "wc": "Lightweight",
      "title": false,
-     "rounds": 3,
-     "card": "prelim"
+     "rounds": 5,
+     "card": "main"
     },
     {
-     "a": "Anvarbek Daniyalbekov",
-     "b": "Robert Bryczek",
+     "a": "Islam Dulatov",
+     "b": "Levan Chokheli",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Shara Magomedov",
+     "b": "Israel Adesanya",
      "wc": "Middleweight",
      "title": false,
-     "rounds": 3,
-     "card": "prelim"
+     "rounds": 5,
+     "card": "main"
     }
    ],
-   "src": "wikipedia",
+   "src": "api",
    "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/UFC_Fight_Night_295.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
@@ -565,7 +565,25 @@
    "name": "UFC Fight Night 300",
    "date": "2027-02-27",
    "location": "",
-   "bouts": []
+   "bouts": [
+    {
+     "a": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "wc": "Lightweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Bruce Whitehead",
+     "b": "Salhahuddin Everett",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    }
+   ],
+   "src": "wikipedia"
   },
   {
    "name": "UFC Fight Night 301",
