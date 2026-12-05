@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T23:56:29.408Z",
+ "built": "2026-12-05T14:28:32.769Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -541,11 +541,34 @@
    "name": "UFC 337",
    "date": "2027-02-20",
    "location": "Kia Center, Orlando, Florida, U.S.",
-   "bouts": [],
-   "src": ""
+   "bouts": [
+    {
+     "a": "Sean Strickland",
+     "b": "Nassourdine Imavov",
+     "wc": "Middleweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Jorge Masvidal",
+     "b": "Mike Perry",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    }
+   ],
+   "src": "wikipedia"
   },
   {
    "name": "UFC Fight Night 300",
+   "date": "2027-02-27",
+   "location": "",
+   "bouts": []
+  },
+  {
+   "name": "UFC Fight Night 301",
    "date": "2027-03-06",
    "location": "Meta Apex, Las Vegas, Nevada, U.S.",
    "bouts": []
