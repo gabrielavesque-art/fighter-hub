@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T19:04:53.265Z",
+ "built": "2026-12-10T06:54:09.867Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -446,43 +446,51 @@
      "card": "main"
     },
     {
-     "a": "Alex Perez",
-     "b": "Mitch Raposo",
-     "wc": "Flyweight",
-     "title": true,
-     "rounds": 5,
-     "card": "main"
-    },
-    {
-     "a": "Cezary Oleksiejczuk",
-     "b": "Ryan Loder",
-     "wc": "Middleweight",
-     "title": true,
-     "rounds": 5,
+     "a": "Cody Garbrandt",
+     "b": "Carlos Vera",
+     "wc": "Bantamweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     },
     {
      "a": "Jovan Leka",
      "b": "Thomas Petersen",
      "wc": "Heavyweight",
-     "title": true,
-     "rounds": 5,
+     "title": false,
+     "rounds": 3,
      "card": "main"
     },
     {
-     "a": "Cody Garbrandt",
-     "b": "Carlos Vera",
-     "wc": "Bantamweight",
-     "title": true,
-     "rounds": 5,
+     "a": "Taner Trembley",
+     "b": "Manolo Zecchini",
+     "wc": "Featherweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Mitch Raposo",
+     "b": "Alex Perez",
+     "wc": "Flyweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     },
     {
      "a": "Sean King III",
      "b": "Ollie Schmid",
      "wc": "Featherweight",
-     "title": true,
-     "rounds": 5,
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Cezary Oleksiejczuk",
+     "b": "Ryan Loder",
+     "wc": "Middleweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     }
    ],
