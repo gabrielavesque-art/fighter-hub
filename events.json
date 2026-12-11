@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T08:32:44.203Z",
+ "built": "2026-12-11T22:04:50.197Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -8,44 +8,12 @@
    "location": "T-Mobile Arena, Las Vegas, Nevada, U.S.",
    "bouts": [
     {
-     "a": "Nilson Rojas",
-     "b": "Roque ConceiÃ§Ã£o",
-     "wc": "Flyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Michelle Montague",
-     "b": "Jacqueline Cavalcanti",
-     "wc": "Women's Bantamweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Junior Tafa",
-     "b": "Quentin Pasley",
-     "wc": "Light Heavyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
      "a": "Carli Judice",
      "b": "Maycee Barber",
      "wc": "Women's Flyweight",
      "title": false,
      "rounds": 3,
      "card": "prelim"
-    },
-    {
-     "a": "Charles Johnson",
-     "b": "Brandon Moreno",
-     "wc": "Flyweight",
-     "title": false,
-     "rounds": 5,
-     "card": "main"
     },
     {
      "a": "Bo Nickal",
@@ -72,12 +40,36 @@
      "card": "main"
     },
     {
-     "a": "Ethyn Ewing",
-     "b": "Kyler Phillips",
-     "wc": "Bantamweight",
+     "a": "Nilson Rojas",
+     "b": "Roque ConceiÃ§Ã£o",
+     "wc": "Flyweight",
      "title": false,
-     "rounds": 5,
-     "card": "main"
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Michelle Montague",
+     "b": "Jacqueline Cavalcanti",
+     "wc": "Women's Bantamweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Shanelle Dyer",
+     "b": "Angela Hill",
+     "wc": "Women's Strawweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
+    },
+    {
+     "a": "Chris Padilla",
+     "b": "Chase Hooper",
+     "wc": "Lightweight",
+     "title": false,
+     "rounds": 3,
+     "card": "prelim"
     }
    ],
    "src": "api"
@@ -589,6 +581,14 @@
      "wc": "Welterweight",
      "title": false,
      "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Caio Borralho",
+     "b": "Gregory Rodrigues",
+     "wc": "Middleweight",
+     "title": true,
+     "rounds": 5,
      "card": "main"
     },
     {
