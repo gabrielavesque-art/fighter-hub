@@ -1,71 +1,7 @@
 {
- "built": "2026-12-12T20:51:26.086Z",
+ "built": "2026-12-13T06:52:16.217Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
-  {
-   "name": "UFC 335: Oliveira vs. Lopes",
-   "date": "2026-12-12",
-   "location": "T-Mobile Arena, Las Vegas, Nevada, U.S.",
-   "bouts": [
-    {
-     "a": "Carli Judice",
-     "b": "Maycee Barber",
-     "wc": "Women's Flyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Bo Nickal",
-     "b": "Joe Pyfer",
-     "wc": "Middleweight",
-     "title": false,
-     "rounds": 5,
-     "card": "main"
-    },
-    {
-     "a": "Baisangur Susurkaev",
-     "b": "Damian Pinas",
-     "wc": "Middleweight",
-     "title": false,
-     "rounds": 5,
-     "card": "main"
-    },
-    {
-     "a": "Nilson Rojas",
-     "b": "Roque ConceiÃ§Ã£o",
-     "wc": "Flyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Michelle Montague",
-     "b": "Jacqueline Cavalcanti",
-     "wc": "Women's Bantamweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Shanelle Dyer",
-     "b": "Angela Hill",
-     "wc": "Women's Strawweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    },
-    {
-     "a": "Chris Padilla",
-     "b": "Chase Hooper",
-     "wc": "Lightweight",
-     "title": false,
-     "rounds": 3,
-     "card": "prelim"
-    }
-   ],
-   "src": "api"
-  },
   {
    "name": "UFC Fight Night: Rodríguez vs. Garcia",
    "date": "2027-01-16",
@@ -376,7 +312,8 @@
      "card": "main"
     }
    ],
-   "src": "wikipedia"
+   "src": "wikipedia",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/UFC_336_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
    "name": "UFC Fight Night: Salkilld vs. Saint Denis",
