@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T06:52:16.217Z",
+ "built": "2026-12-13T20:01:16.753Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -217,7 +217,7 @@
     },
     {
      "a": "Ty Miller",
-     "b": "TBD",
+     "b": "Chris Alvidrez",
      "wc": "Welterweight",
      "title": false,
      "rounds": 3,
@@ -487,49 +487,23 @@
      "title": false,
      "rounds": 3,
      "card": "main"
+    },
+    {
+     "a": "Miranda Maverick",
+     "b": "Eduarda Moura",
+     "wc": "Women's Flyweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
     }
    ],
    "src": "wikipedia"
   },
   {
-   "name": "UFC 337",
+   "name": "UFC 337: Strickland vs. Imavov 2",
    "date": "2027-02-20",
    "location": "Kia Center, Orlando, Florida, U.S.",
-   "bouts": [
-    {
-     "a": "Sean Strickland",
-     "b": "Nassourdine Imavov",
-     "wc": "Middleweight",
-     "title": true,
-     "rounds": 5,
-     "card": "main"
-    },
-    {
-     "a": "Jorge Masvidal",
-     "b": "Mike Perry",
-     "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Caio Borralho",
-     "b": "Gregory Rodrigues",
-     "wc": "Middleweight",
-     "title": true,
-     "rounds": 5,
-     "card": "main"
-    },
-    {
-     "a": "Brunno Ferreira",
-     "b": "Ryan Gandra",
-     "wc": "Middleweight",
-     "title": true,
-     "rounds": 5,
-     "card": "main"
-    }
-   ],
-   "src": "wikipedia"
+   "bouts": []
   },
   {
    "name": "UFC Fight Night 300",
@@ -551,6 +525,22 @@
      "title": false,
      "rounds": 3,
      "card": "main"
+    },
+    {
+     "a": "Damien Anderson",
+     "b": "Ryan Kuse",
+     "wc": "Featherweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Alexia Thainara",
+     "b": "Loopy Godínez",
+     "wc": "Women's Strawweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
     }
    ],
    "src": "wikipedia"
@@ -560,6 +550,13 @@
    "date": "2027-03-06",
    "location": "Meta Apex, Las Vegas, Nevada, U.S.",
    "bouts": []
+  },
+  {
+   "name": "UFC Fight Night 302",
+   "date": "2027-03-27",
+   "location": "IG Arena, Nagoya, Japan",
+   "bouts": [],
+   "src": ""
   }
  ]
 }
