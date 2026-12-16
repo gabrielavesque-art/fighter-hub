@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:18:36.962Z",
+ "built": "2026-12-16T01:20:19.842Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -310,6 +310,14 @@
      "title": true,
      "rounds": 5,
      "card": "main"
+    },
+    {
+     "a": "Rob Font",
+     "b": "Charles Jourdain",
+     "wc": "Bantamweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
     }
    ],
    "src": "wikipedia",
@@ -491,6 +499,14 @@
     {
      "a": "Miranda Maverick",
      "b": "Eduarda Moura",
+     "wc": "Women's Flyweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Manon Fiorot",
+     "b": "Wang Cong",
      "wc": "Women's Flyweight",
      "title": false,
      "rounds": 3,
