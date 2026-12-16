@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T08:04:42.438Z",
+ "built": "2026-12-16T16:04:33.534Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -568,7 +568,20 @@
    "bouts": []
   },
   {
+   "name": "UFC 338",
+   "date": "2027-03-13",
+   "location": "Honda Center, Anaheim, California, U.S.",
+   "bouts": []
+  },
+  {
    "name": "UFC Fight Night 302",
+   "date": "2027-03-20",
+   "location": "The O 2 Arena, London, England",
+   "bouts": [],
+   "src": ""
+  },
+  {
+   "name": "UFC Fight Night 303",
    "date": "2027-03-28",
    "location": "IG Arena, Nagoya, Japan",
    "bouts": [],
