@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:26:52.328Z",
+ "built": "2026-12-17T11:45:26.620Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -120,8 +120,8 @@
    "location": "Meta Apex, Las Vegas, Nevada, U.S.",
    "bouts": [
     {
-     "a": "Gabriel Bonfim",
-     "b": "Sean Brady",
+     "a": "Sean Brady",
+     "b": "Gabriel Bonfim",
      "wc": "Welterweight",
      "title": false,
      "rounds": 3,
@@ -420,6 +420,14 @@
      "a": "Tai Tuivasa",
      "b": "Jhonata Diniz",
      "wc": "Heavyweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Ismail Naurdiev",
+     "b": "Cameron Rowston",
+     "wc": "Middleweight",
      "title": true,
      "rounds": 5,
      "card": "main"
