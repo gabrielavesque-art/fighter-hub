@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T20:17:08.957Z",
+ "built": "2026-12-20T10:55:18.322Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -110,6 +110,14 @@
      "title": false,
      "rounds": 3,
      "card": "prelim"
+    },
+    {
+     "a": "Jackson McVey",
+     "b": "Douglas da Lapa",
+     "wc": "Middleweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
     }
    ],
    "src": "wikipedia",
@@ -509,6 +517,14 @@
      "a": "Miranda Maverick",
      "b": "Eduarda Moura",
      "wc": "Women's Flyweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Michał Oleksiejczuk",
+     "b": "Vicente Luque",
+     "wc": "Middleweight",
      "title": true,
      "rounds": 5,
      "card": "main"
