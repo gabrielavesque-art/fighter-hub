@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T21:58:00.130Z",
+ "built": "2026-12-26T11:46:03.700Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -582,7 +582,25 @@
    "name": "UFC Fight Night 301",
    "date": "2027-03-06",
    "location": "Meta Apex, Las Vegas, Nevada, U.S.",
-   "bouts": []
+   "bouts": [
+    {
+     "a": "Kai Kamaka III",
+     "b": "Tom Pagliarulo",
+     "wc": "Featherweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Jonny Parsons",
+     "b": "Jaden Ortega",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    }
+   ],
+   "src": "wikipedia"
   },
   {
    "name": "UFC 338",
