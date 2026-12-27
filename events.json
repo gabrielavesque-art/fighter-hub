@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T11:53:19.085Z",
+ "built": "2026-12-27T21:27:40.499Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -318,6 +318,14 @@
      "wc": "Heavyweight",
      "title": true,
      "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Magomed Ankaleav",
+     "b": "Paulo Costa",
+     "wc": "Light Heavyweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     }
    ],
