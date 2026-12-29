@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T01:07:41.129Z",
+ "built": "2026-12-29T13:40:31.616Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -318,6 +318,22 @@
      "wc": "Heavyweight",
      "title": true,
      "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "MMA Guru",
+     "b": "MMA Joey",
+     "wc": "Heavyweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Money Manzel MMA",
+     "b": "Aiemann Zahabi",
+     "wc": "Bantamweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     }
    ],
