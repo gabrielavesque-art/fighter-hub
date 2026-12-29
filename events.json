@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T13:40:31.616Z",
+ "built": "2026-12-29T22:43:33.341Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -319,22 +319,6 @@
      "title": true,
      "rounds": 5,
      "card": "main"
-    },
-    {
-     "a": "MMA Guru",
-     "b": "MMA Joey",
-     "wc": "Heavyweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Money Manzel MMA",
-     "b": "Aiemann Zahabi",
-     "wc": "Bantamweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
     }
    ],
    "src": "wikipedia",
@@ -547,10 +531,52 @@
    "bouts": []
   },
   {
-   "name": "UFC Fight Night: Fiziev vs. Ribovics",
+   "name": "UFC Fight Night 300",
    "date": "2027-02-27",
    "location": "",
-   "bouts": []
+   "bouts": [
+    {
+     "a": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "wc": "Lightweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Bruce Whitehead",
+     "b": "Salhahuddin Everett",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Damien Anderson",
+     "b": "Ryan Kuse",
+     "wc": "Featherweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Alexia Thainara",
+     "b": "Loopy Godínez",
+     "wc": "Women's Strawweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Lucas Armand",
+     "b": "Adama Diop",
+     "wc": "Heavyweight",
+     "title": true,
+     "rounds": 5,
+     "card": "main"
+    }
+   ],
+   "src": "wikipedia"
   },
   {
    "name": "UFC Fight Night 301",
