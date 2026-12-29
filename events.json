@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T14:30:22.061Z",
+ "built": "2026-12-29T01:07:41.129Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -257,17 +257,17 @@
      "card": "main"
     },
     {
-     "a": "Lance Gibson Jr.",
-     "b": "Michael Johnson",
-     "wc": "Lightweight",
+     "a": "Gable Steveson",
+     "b": "Terrance Chatman",
+     "wc": "Heavyweight",
      "title": false,
      "rounds": 3,
      "card": "main"
     },
     {
-     "a": "Tanner Boser",
-     "b": "José Montanha",
-     "wc": "Heavyweight",
+     "a": "Lance Gibson Jr.",
+     "b": "Michael Johnson",
+     "wc": "Lightweight",
      "title": false,
      "rounds": 3,
      "card": "main"
@@ -281,17 +281,17 @@
      "card": "main"
     },
     {
-     "a": "Gable Steveson",
-     "b": "Terrance Chatman",
-     "wc": "Heavyweight",
+     "a": "Serhiy Sidey",
+     "b": "Louis Lee Scott",
+     "wc": "Bantamweight",
      "title": false,
      "rounds": 3,
      "card": "main"
     },
     {
-     "a": "Serhiy Sidey",
-     "b": "Louis Lee Scott",
-     "wc": "Bantamweight",
+     "a": "Tanner Boser",
+     "b": "José Montanha",
+     "wc": "Heavyweight",
      "title": false,
      "rounds": 3,
      "card": "main"
@@ -531,52 +531,10 @@
    "bouts": []
   },
   {
-   "name": "UFC Fight Night 300",
+   "name": "UFC Fight Night: Fiziev vs. Ribovics",
    "date": "2027-02-27",
    "location": "",
-   "bouts": [
-    {
-     "a": "Rafael Fiziev",
-     "b": "Esteban Ribovics",
-     "wc": "Lightweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Bruce Whitehead",
-     "b": "Salhahuddin Everett",
-     "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Damien Anderson",
-     "b": "Ryan Kuse",
-     "wc": "Featherweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Alexia Thainara",
-     "b": "Loopy Godínez",
-     "wc": "Women's Strawweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Lucas Armand",
-     "b": "Adama Diop",
-     "wc": "Heavyweight",
-     "title": true,
-     "rounds": 5,
-     "card": "main"
-    }
-   ],
-   "src": "wikipedia"
+   "bouts": []
   },
   {
    "name": "UFC Fight Night 301",
@@ -595,14 +553,6 @@
      "a": "Jonny Parsons",
      "b": "Jaden Ortega",
      "wc": "Welterweight",
-     "title": false,
-     "rounds": 3,
-     "card": "main"
-    },
-    {
-     "a": "Dricus du Plessis",
-     "b": "Brendan Allen",
-     "wc": "Middleweight",
      "title": false,
      "rounds": 3,
      "card": "main"
