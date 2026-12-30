@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T12:56:06.693Z",
+ "built": "2026-12-30T22:47:09.734Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -140,6 +140,14 @@
      "a": "Pat Sabatini",
      "b": "Vinicius Oliveira",
      "wc": "Featherweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Curtis Blaydes",
+     "b": "Tyrell Fortune",
+     "wc": "Heavyweight",
      "title": false,
      "rounds": 3,
      "card": "main"
