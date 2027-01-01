@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T13:46:11.265Z",
+ "built": "2027-01-01T22:46:13.670Z",
  "source": "en.wikipedia.org — List of UFC events",
  "events": [
   {
@@ -327,6 +327,22 @@
      "title": true,
      "rounds": 5,
      "card": "main"
+    },
+    {
+     "a": "Belal Muhammad",
+     "b": "Mike Malott",
+     "wc": "Welterweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
+    },
+    {
+     "a": "Reiner de Ridder",
+     "b": "Alonzo Menefield",
+     "wc": "Light Heavyweight",
+     "title": false,
+     "rounds": 3,
+     "card": "main"
     }
    ],
    "src": "wikipedia",
@@ -597,6 +613,14 @@
      "wc": "Heavyweight",
      "title": true,
      "rounds": 5,
+     "card": "main"
+    },
+    {
+     "a": "Namsrai Batbayar",
+     "b": "Christian Natividad",
+     "wc": "Flyweight",
+     "title": false,
+     "rounds": 3,
      "card": "main"
     }
    ],
